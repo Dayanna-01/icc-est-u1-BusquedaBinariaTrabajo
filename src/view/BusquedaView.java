@@ -41,6 +41,7 @@ public class BusquedaView {
         
         System.out.print("Lista inicial (sin ordenar): ");
         imprimirArreglo(listaPersonas);
+        System.out.println();
         
         controller.ordenarArreglo(listaPersonas);
         
